@@ -10,32 +10,38 @@
 </head>
 <body class="projects">
   <header><nav aria-label="Main">
-<a href="../">Home</a>
-<a href="../games/">Games</a>
-<a href="../music/">Music</a>
-<a href="../projects/" aria-current="page">Projects</a>
-<a href="../about/">About</a>
-</nav></header>
+<a href="../" data-i18n="home">Home</a>
+<a href="../games/" data-i18n="games">Games</a>
+<a href="../music/" data-i18n="music">Music</a>
+<a href="../projects/" aria-current="page" data-i18n="projects">Projects</a>
+<a href="../about/" data-i18n="about">About</a>
+</nav>
+    <div class="languages" role="group" aria-label="Language" hidden>
+      <button lang="en" title="English" aria-pressed="true">EN</button>
+      <button lang="sr-Latn" title="Srpski" aria-pressed="false">SR</button>
+      <button lang="ja" title="日本語" aria-pressed="false">日本語</button>
+    </div>
+  </header>
   <main>
-    <h1>Other projects</h1>
+    <h1 data-i18n="other">Other projects</h1>
     <section class="panel explorer">
       <h2>~/projects</h2>
       <details open>
-        <summary>Game engine</summary>
-        <p><a href="https://github.com/crknuchu/WhiteEngine">WhiteEngine on GitHub</a></p>
+        <summary data-i18n="engine">Game engine</summary>
+        <p><a href="https://github.com/crknuchu/WhiteEngine" data-i18n="github">WhiteEngine on GitHub</a></p>
       </details>
       <details open>
-        <summary>Game jams</summary>
-        <p><a href="https://itch.io/jam/skc-game-jam">SKC Game Jam on itch.io</a></p>
-        <p>DC Krov Game Jam</p>
-        <p>//TODO: make the DC Krov game archive public</p>
+        <summary data-i18n="jams">Game jams</summary>
+        <p><a href="https://itch.io/jam/skc-game-jam" data-i18n="skc">SKC Game Jam on itch.io</a></p>
+        <p data-i18n="krov">DC Krov Game Jam</p>
+        <p data-i18n="publish">//TODO: make the DC Krov game archive public</p>
       </details>
       <details open>
-        <summary>Manga scanlations</summary>
-        <p>I work on Serbian scanlations, including redrawing manga panels.</p>
-        <p>Look Back</p>
-        <p>Goodbye, Eri</p>
-        <p>//TODO: implement reader</p>
+        <summary data-i18n="manga">Manga scanlations</summary>
+        <p data-i18n="redraw">I work on Serbian scanlations, including redrawing manga panels.</p>
+        <p data-i18n="lookBack">Look Back</p>
+        <p data-i18n="eri">Goodbye, Eri</p>
+        <p data-i18n="reader">//TODO: implement reader</p>
       </details>
     </section>
   </main>

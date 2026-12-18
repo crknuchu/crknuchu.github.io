@@ -10,22 +10,28 @@
 </head>
 <body class="about">
   <header><nav aria-label="Main">
-<a href="../">Home</a>
-<a href="../games/">Games</a>
-<a href="../music/">Music</a>
-<a href="../projects/">Projects</a>
-<a href="../about/" aria-current="page">About</a>
-</nav></header>
+<a href="../" data-i18n="home">Home</a>
+<a href="../games/" data-i18n="games">Games</a>
+<a href="../music/" data-i18n="music">Music</a>
+<a href="../projects/" data-i18n="projects">Projects</a>
+<a href="../about/" aria-current="page" data-i18n="about">About</a>
+</nav>
+    <div class="languages" role="group" aria-label="Language" hidden>
+      <button lang="en" title="English" aria-pressed="true">EN</button>
+      <button lang="sr-Latn" title="Srpski" aria-pressed="false">SR</button>
+      <button lang="ja" title="日本語" aria-pressed="false">日本語</button>
+    </div>
+  </header>
   <main>
-    <h1>About me</h1>
+    <h1 data-i18n="bio">About me</h1>
     <section class="panel">
-      <h2>Mihailo Bogdanović</h2>
-      <p>I make <a href="../games/">games</a> and <a href="../music/">music</a>.<br>Currently learning low-level programming and Japanese.</p>
+      <h2 data-i18n="author">Mihailo Bogdanović</h2>
+      <p><span data-i18n="intro">I make </span><a href="../games/" data-i18n="myGames">games</a><span data-i18n="and"> and </span><a href="../music/" data-i18n="myMusic">music</a><span data-i18n="ending">.</span><br><span data-i18n="learning">Currently learning low-level programming and Japanese.</span></p>
       <p><a href="mailto:mihailo.bogdanovic1@gmail.com">mihailo.bogdanovic1@gmail.com</a></p>
       <div class="links"><a href="https://www.linkedin.com/in/mihailobogdanovic/">LinkedIn</a>
         <a href="https://github.com/crknuchu">GitHub</a>
         <a href="https://crknuchu.itch.io/">itch.io</a>
-        <a href="../MihailoBogdanovic_CV.pdf" download>Download CV</a></div>
+        <a href="../MihailoBogdanovic_CV.pdf" download data-i18n="cv">Download CV</a></div>
     </section>
   </main>
   <footer><span><img src="../heart.svg" width="20" height="18" alt=""> crknuchu</span>

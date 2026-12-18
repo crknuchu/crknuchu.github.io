@@ -3,6 +3,11 @@
   src: url(font.ttf);
   font-display: swap;
 }
+@font-face {
+  font-family: DotGothic16;
+  src: url("fonts/dotgothic16/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
 * {box-sizing:border-box}
 body {
   --accent:#ffd264;
@@ -106,3 +111,24 @@ iframe {display:block;width:100%;border:0;margin-top:24px}
   margin:10px 0;
   text-shadow:0 4px #465329;
 }
+
+header {position:relative}
+.languages:not([hidden]) {
+  display:flex;
+  justify-content:center;
+  position:absolute;
+  right:3%;
+  top:50%;
+  transform:translateY(-50%);
+}
+.languages button {font-size:14px;min-width:44px;min-height:44px}
+.languages [aria-pressed="true"] {color:var(--accent);background:#ffffff12}
+html:lang(ja) body,button[lang="ja"] {
+  font-family:Pixel,DotGothic16,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+}
+html:lang(ja) .menu a {font-size:clamp(16px,4vw,19px)}
+@media(max-width:1050px) {
+  .languages:not([hidden]) {position:static;transform:none}
+  nav a {padding:12px 0 8px}
+}
+html:lang(ja) .home h1 {font-size:min(6.9vw,74px)}
