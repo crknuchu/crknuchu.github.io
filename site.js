@@ -13,7 +13,7 @@ const messages = {
   badWeek: ["Bad Week", "Bad Week", "バッドウィーク"],
   krov: ["DC Krov Game Jam", "DC Krov Game Jam", "ディーシー・クロヴ・ゲームジャム"],
   lookBack: ["Look Back", "Look Back", "ルックバック"],
-  eri: ["Goodbye, Eri", "Goodbye, Eri", "グッバイ・エリ"],
+  eri: ["Goodbye, Eri", "Goodbye, Eri", "さよなら絵梨"],
 
   home: ["Home", "Početna", "ホーム"],
   games: ["Games", "Igre", "ゲーム"],
